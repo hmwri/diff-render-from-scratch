@@ -1,0 +1,22 @@
+[project]
+dependencies = [
+  "matplotlib>=3.10.8",
+  "torchvision",
+  "torch",
+  "torchaudio",
+  "numpy>=2.4.4",
+]
+name = "diffrendertest"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu128" }]
+torchvision = [{ index = "pytorch-cu128" }]
+torchaudio = [{ index = "pytorch-cu128" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
